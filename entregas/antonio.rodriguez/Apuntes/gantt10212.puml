@@ -1,0 +1,9 @@
+@startgantt
+Title GTAVI Development Timeline
+Project starts 2022-02-01
+printscale monthly
+-- 1. Concepto y vision --
+[Definicion proyecto] lasts 1 month 30 days ends 2022-05-01
+
+
+@endgantt
